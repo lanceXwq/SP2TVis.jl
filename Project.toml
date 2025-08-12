@@ -3,7 +3,11 @@ uuid = "7c7352e8-77bd-4213-87d8-0c79b3b37c43"
 authors = ["Lance (Weiqing) Xu <lance.xwq@gmail.com> and contributors"]
 version = "1.0.0-DEV"
 
+[deps]
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+
 [compat]
+GLMakie = "0.13.5"
 julia = "1.11"
 
 [extras]

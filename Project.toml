@@ -1,0 +1,13 @@
+name = "SP2TVis"
+uuid = "7c7352e8-77bd-4213-87d8-0c79b3b37c43"
+authors = ["Lance (Weiqing) Xu <lance.xwq@gmail.com> and contributors"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.11"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
